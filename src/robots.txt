@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://kaapipedia-six-cups.bermitocoffee.chatgpt.site/sitemap.xml
